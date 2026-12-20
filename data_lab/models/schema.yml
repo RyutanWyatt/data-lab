@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: daily_goal_check
+    columns:
+      - name: date
+        tests:
+          - unique
+          - not_null
+      - name: steps
+        tests:
+          - not_null
